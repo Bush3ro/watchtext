@@ -17,19 +17,19 @@
 **Deixe a sua IA instalar** (Claude Code, Codex, Gemini CLI, Grok). Envie isto:
 
 ```text
-Install watchtext for me by following https://raw.githubusercontent.com/Bush3ro/watchtext/v0.1.1/INSTALL.md
+Install watchtext for me by following https://raw.githubusercontent.com/Bush3ro/watchtext/v0.1.2/INSTALL.md
 ```
 
-**Claude Desktop:** baixe [watchtext-lite.mcpb](https://github.com/Bush3ro/watchtext/releases/latest/download/watchtext-lite.mcpb), abra **Settings → Extensions**, arraste o arquivo para essa janela e instale. Não clique duas vezes: o Windows muitas vezes não sabe abri-lo.
+**Claude Desktop:** baixe [watchtext.mcpb](https://github.com/Bush3ro/watchtext/releases/latest/download/watchtext.mcpb), abra **Settings → Extensions**, arraste o arquivo para essa janela e instale. Não clique duas vezes: o Windows muitas vezes não sabe abri-lo.
 
 Não funciona no celular nem no navegador, porque o watchtext roda no seu computador.
 
-## Lite e Full
+## Ideia: Extra
 
-Esta é a edição **Lite**. Também **planejo** uma maior, **Full**, para as suas próprias gravações e para podcasts. Ela não vai baixar o som nem a
-imagem do YouTube e do TikTok. Ainda não foi lançada e pode mudar. **Você usaria? [Me diga em Discussions](https://github.com/Bush3ro/watchtext/discussions).**
+**Estou pensando em** uma edição maior, **Extra**, para as suas próprias gravações e para podcasts. Ela não baixaria o som nem a imagem do
+YouTube e do TikTok. Por enquanto é só uma ideia: não foi lançada e pode mudar ou nunca sair. **Você usaria? [Me diga em Discussions](https://github.com/Bush3ro/watchtext/discussions).**
 
-|  | **Lite** (esta) | **Full** (planejada) |
+|  | **watchtext** | **Extra** (ideia) |
 |---|---|---|
 | Vídeos com legendas | ✅ alguns segundos | ✅ igual |
 | YouTube e TikTok sem legendas | um erro claro | um erro claro |

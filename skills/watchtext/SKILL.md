@@ -38,7 +38,7 @@ Use the `watchtext` MCP tools. If they are missing but you can run commands, use
 
 ## Command line
 
-`uvx --from "watchtext @ https://github.com/Bush3ro/watchtext/archive/refs/tags/v0.1.1.zip" watchtext <command>`
+`uvx --from "watchtext @ https://github.com/Bush3ro/watchtext/archive/refs/tags/v0.1.2.zip" watchtext <command>`
 
 | Command | |
 |---|---|

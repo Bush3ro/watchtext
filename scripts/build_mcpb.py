@@ -21,8 +21,8 @@ TOOLS = {
 def bundle():
     manifest = {
         "manifest_version": "0.4",
-        "name": "watchtext-lite",
-        "display_name": "watchtext Lite",
+        "name": "watchtext",
+        "display_name": "watchtext",
         "version": project["version"],
         "description": "Lets your AI read YouTube and TikTok videos through their captions.",
         "author": {"name": "Bush3ro", "url": "https://github.com/Bush3ro"},
@@ -44,9 +44,9 @@ def bundle():
         "compatibility": {"platforms": ["darwin", "win32", "linux"], "runtimes": {"python": project["requires-python"]}},
     }
     pyproject = "\n".join([
-        "[project]", 'name = "watchtext-lite"', f'version = "{project["version"]}"',
+        "[project]", 'name = "watchtext"', f'version = "{project["version"]}"',
         f'requires-python = "{project["requires-python"]}"', f"dependencies = {json.dumps(project["dependencies"])}", ""])
-    target = ROOT / "dist" / "watchtext-lite.mcpb"
+    target = ROOT / "dist" / "watchtext.mcpb"
     target.parent.mkdir(exist_ok=True)
     with zipfile.ZipFile(target, "w", zipfile.ZIP_DEFLATED) as z:
         z.writestr("manifest.json", json.dumps(manifest, indent=2))

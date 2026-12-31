@@ -1,6 +1,6 @@
 {
   "name": "watchtext",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Lets AI agents read videos: the complete captions of YouTube and TikTok videos. Free, local, no API keys.",
   "author": {
     "name": "Bush3ro"

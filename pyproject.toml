@@ -1,6 +1,6 @@
 [project]
 name = "watchtext"
-version = "0.1.1"
+version = "0.1.2"
 description = "MCP server that lets AI agents read videos: the complete, faithful text of YouTube and TikTok videos. Free, local, no API keys."
 readme = "README.md"
 requires-python = ">=3.12"

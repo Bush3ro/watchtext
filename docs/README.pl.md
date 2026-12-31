@@ -15,21 +15,21 @@
 **Niech zrobi to Twoja AI** (Claude Code, Codex, Gemini CLI, Grok). Wyślij jej:
 
 ```text
-Install watchtext for me by following https://raw.githubusercontent.com/Bush3ro/watchtext/v0.1.1/INSTALL.md
+Install watchtext for me by following https://raw.githubusercontent.com/Bush3ro/watchtext/v0.1.2/INSTALL.md
 ```
 
-**Claude Desktop:** pobierz [watchtext-lite.mcpb](https://github.com/Bush3ro/watchtext/releases/latest/download/watchtext-lite.mcpb), otwórz **Settings → Extensions** i przeciągnij plik na to okno. Potem kliknij instalację. Nie klikaj pliku dwa razy, bo Windows często nie wie, czym go otworzyć.
+**Claude Desktop:** pobierz [watchtext.mcpb](https://github.com/Bush3ro/watchtext/releases/latest/download/watchtext.mcpb), otwórz **Settings → Extensions** i przeciągnij plik na to okno. Potem kliknij instalację. Nie klikaj pliku dwa razy, bo Windows często nie wie, czym go otworzyć.
 
 **Co musi być włączone:** komputer i aplikacja z AI (np. Claude Desktop, Claude Code albo Codex) na tym samym komputerze. Na stronach takich jak
 claude.ai i chatgpt.com, na telefonie i w sesjach w chmurze watchtext nie zadziała, bo nie mają one dostępu do Twojego komputera. Każda aplikacja
 potrzebuje osobnego podłączenia. Po instalacji zamknij aplikację całkowicie, otwórz ją ponownie i zacznij nowy czat.
 
-## Lite i Full
+## Plan: Extra
 
-To jest **Lite**. **Planuję** też większą wersję, **Full**, do Twoich własnych nagrań i podcastów. Nie będzie pobierać dźwięku ani obrazu
-z YouTube i TikToka. Nie jest jeszcze wydana i może się zmienić. **Chcesz ją? [Napisz w Discussions](https://github.com/Bush3ro/watchtext/discussions).**
+**Myślę o** większej wersji, **Extra**, do Twoich własnych nagrań i podcastów. Nie pobierałaby dźwięku ani obrazu z YouTube i TikToka.
+Na razie to tylko pomysł: nie jest wydana, może się zmienić albo nigdy nie powstać. **Chcesz ją? [Napisz w Discussions](https://github.com/Bush3ro/watchtext/discussions).**
 
-|  | **Lite** (ta) | **Full** (plan) |
+|  | **watchtext** | **Extra** (plan) |
 |---|---|---|
 | Filmy z napisami | ✅ kilka sekund | ✅ tak samo |
 | YouTube i TikTok bez napisów | jasny błąd | jasny błąd |

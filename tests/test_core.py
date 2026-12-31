@@ -193,7 +193,7 @@ def test_files_in_the_current_folder_are_never_run(tmp_path, monkeypatch, ears):
     assert not any("node.bat" in x.lower() for x in core.js_runtime())
 
 
-def test_lite_never_runs_the_player_code_of_youtube(monkeypatch):
+def test_the_player_code_of_youtube_is_never_run(monkeypatch):
     commands = []
     monkeypatch.setattr(core, "run", lambda cmd, *a, **kw: commands.append(cmd) or subprocess.CompletedProcess(cmd, 0, "{}", ""))
     core.yt_dlp("-J", target=["x"])
@@ -202,7 +202,7 @@ def test_lite_never_runs_the_player_code_of_youtube(monkeypatch):
 
 @pytest.fixture
 def ears(monkeypatch):
-    """A stand-in for the Full edition."""
+    """A stand-in for an add-on that can listen."""
     monkeypatch.setitem(core.SOURCES, "speech", "speech")
     addon = SimpleNamespace(listen=lambda info, language, status: ("pl", [(0, 900, "cześć")], []))
     monkeypatch.setattr(core, "addon", lambda: addon)

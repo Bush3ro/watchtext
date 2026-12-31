@@ -211,7 +211,7 @@ def update_yt_dlp(auto=False):
 
 
 def js_runtime():
-    """Only an add-on needs YouTube's player code. Captions come without it, so Lite never downloads or runs it."""
+    """Only an add-on needs YouTube's player code. Captions come without it, so watchtext never downloads or runs it."""
     if not addon():
         return ["--no-js-runtimes", "--extractor-args", "youtube:player_skip=js"]
     # yt-dlp finds Deno by itself; apps started from a desktop often lack Node on PATH, so look for it.
@@ -619,7 +619,7 @@ network = threading.BoundedSemaphore(3)
 
 @lru_cache(maxsize=1)
 def addon():
-    """The Full edition is a separate package that plugs in here. None in this edition."""
+    """An optional package that plugs in here. None when it is not installed."""
     return importlib.import_module("watchtext_full") if importlib.util.find_spec("watchtext_full") else None
 
 
@@ -673,7 +673,7 @@ def captions(info, language):
         if e.code != "no_captions":
             raise
         if not addon():
-            raise Failure(e.code, e.message, f"{e.next_step} watchtext Lite only reads captions. Do not guess what the video says.".strip())
+            raise Failure(e.code, e.message, f"{e.next_step} watchtext only reads captions. Do not guess what the video says.".strip())
         if language and info.get("language") and base(info["language"]) != base(language):
             raise  # listening gives the words that are spoken, not a translation
         return None

@@ -13,7 +13,7 @@ The complete text of YouTube and TikTok videos, for AI agents. Free, on your own
 
 **English** · [Polski](docs/README.pl.md) · [Español](docs/README.es.md) · [Português](docs/README.pt-BR.md) · [简体中文](docs/README.zh-CN.md)
 
-**[Install](#install)** · **[What to ask](#what-you-can-ask-your-ai)** · **[Tools](#tools)** · **[Limits](#limits)** · **[Lite and Full](#lite-and-full)** · **[Help](#something-wrong-or-missing)**
+**[Install](#install)** · **[What to ask](#what-you-can-ask-your-ai)** · **[Tools](#tools)** · **[Limits](#limits)** · **[Plans](#planned-extra)** · **[Help](#something-wrong-or-missing)**
 
 ![An AI answers a question about a 97 minute NASA documentary with links to the exact moments](docs/demo.gif)
 
@@ -40,12 +40,12 @@ Works in Claude Code, Codex, Gemini CLI, Grok and other agents that can run comm
 let the agent ask you before each command, and send this:
 
 ```text
-Install watchtext for me by following https://raw.githubusercontent.com/Bush3ro/watchtext/v0.1.1/INSTALL.md
+Install watchtext for me by following https://raw.githubusercontent.com/Bush3ro/watchtext/v0.1.2/INSTALL.md
 ```
 
 ### Claude Desktop: one file
 
-1. Download [**watchtext-lite.mcpb**](https://github.com/Bush3ro/watchtext/releases/latest/download/watchtext-lite.mcpb).
+1. Download [**watchtext.mcpb**](https://github.com/Bush3ro/watchtext/releases/latest/download/watchtext.mcpb).
 2. In Claude Desktop open **Settings → Extensions** and drag the file into that window. Or use **Advanced settings → Install Extension…** there.
 3. Press Install, then start a new chat.
 
@@ -98,7 +98,7 @@ There is also a command line for agents without MCP: `watchtext get <link>`. See
 <a name="downloads"></a>
 ## What it downloads and what it keeps
 
-watchtext Lite never downloads the video or its sound, and it never runs the code of YouTube's player that unlocks them.
+watchtext never downloads the video or its sound, and it never runs the code of YouTube's player that unlocks them.
 
 | What | From | Kept |
 |---|---|---|
@@ -116,12 +116,12 @@ watchtext Lite never downloads the video or its sound, and it never runs the cod
 - Used on Windows 11 and Ubuntu 24.04. The automatic tests also pass on macOS, but I have no Mac to try it on real videos.
 - Tested in real conversations with Claude Code. With Codex, Gemini CLI and Grok I only checked the install commands, and that Gemini and Grok connect. Reports are welcome.
 
-## Lite and Full
+## Planned: Extra
 
-This is **Lite**. I am also **planning** a bigger edition, **Full**, for your own recordings and for podcasts. It will not download sound or
-pictures from YouTube and TikTok. It is not released yet and may still change.
+I am **thinking about** a bigger edition, **Extra**, for your own recordings and for podcasts. It would not download sound or pictures from
+YouTube and TikTok. It is only an idea so far: it is not released, and it may change or never come out.
 
-|  | **Lite** (this one) | **Full** (planned) |
+|  | **watchtext** | **Extra** (planned) |
 |---|---|---|
 | Videos with captions | ✅ a few seconds | ✅ the same |
 | YouTube and TikTok without captions | a clear error | a clear error |
@@ -130,7 +130,7 @@ pictures from YouTube and TikTok. It is not released yet and may still change.
 | Disk space | about 150 MB | about 1 GB |
 | Graphics card | not needed | optional, makes it faster |
 
-Most videos where somebody talks have captions, so Lite is enough for most people. **Would you use Full? [Tell me in Discussions](https://github.com/Bush3ro/watchtext/discussions)**,
+Most videos where somebody talks have captions, so watchtext is enough for most people. **Would you use Extra? [Tell me in Discussions](https://github.com/Bush3ro/watchtext/discussions)**,
 because that decides whether I build it.
 
 ## Something wrong, or missing?

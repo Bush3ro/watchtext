@@ -17,19 +17,19 @@
 **让你的 AI 来安装**（Claude Code、Codex、Gemini CLI、Grok）。把这句话发给它：
 
 ```text
-Install watchtext for me by following https://raw.githubusercontent.com/Bush3ro/watchtext/v0.1.1/INSTALL.md
+Install watchtext for me by following https://raw.githubusercontent.com/Bush3ro/watchtext/v0.1.2/INSTALL.md
 ```
 
-**Claude Desktop：** 下载 [watchtext-lite.mcpb](https://github.com/Bush3ro/watchtext/releases/latest/download/watchtext-lite.mcpb)，打开 **Settings → Extensions**，把文件拖到该窗口中并安装。不要双击文件：Windows 往往不知道用什么打开它。
+**Claude Desktop：** 下载 [watchtext.mcpb](https://github.com/Bush3ro/watchtext/releases/latest/download/watchtext.mcpb)，打开 **Settings → Extensions**，把文件拖到该窗口中并安装。不要双击文件：Windows 往往不知道用什么打开它。
 
 watchtext 在你的电脑上运行，所以不能在手机或浏览器里使用。
 
-## Lite 与 Full
+## 设想：Extra
 
-这是 **Lite** 版。我还**计划**推出更大的 **Full** 版，用于处理你自己的录音、录像和播客。它不会下载 YouTube 和 TikTok 的声音或画面。
-该版本尚未发布，内容可能会有变化。**你想要它吗？[请在 Discussions 告诉我](https://github.com/Bush3ro/watchtext/discussions)。**
+我正在**考虑**推出更大的 **Extra** 版，用于处理你自己的录音、录像和播客。它不会下载 YouTube 和 TikTok 的声音或画面。
+目前这只是一个想法：尚未发布，可能会改变，也可能永远不会推出。**你想要它吗？[请在 Discussions 告诉我](https://github.com/Bush3ro/watchtext/discussions)。**
 
-|  | **Lite**（当前版本） | **Full**（计划中） |
+|  | **watchtext** | **Extra**（设想） |
 |---|---|---|
 | 有字幕的视频 | ✅ 几秒钟 | ✅ 相同 |
 | 没有字幕的 YouTube 和 TikTok 视频 | 明确的错误提示 | 明确的错误提示 |

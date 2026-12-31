@@ -47,7 +47,7 @@ def doctor():
             ok = False
             print(f"[FAIL] {name}: {e}")
 
-    print(f"watchtext {__version__}, {'Full' if addon else 'Lite'} edition, Python {platform.python_version()}, {platform.platform()}")
+    print(f"watchtext {__version__}, {'with add-on, ' if addon else ''}Python {platform.python_version()}, {platform.platform()}")
     line("folder", lambda: core.HOME)
     line("yt-dlp", core.yt_dlp_version)
     line("mcp", lambda: importlib.metadata.version("mcp"))

@@ -9,13 +9,12 @@ The addresses contain the version, so that you install exactly what was released
 
 ## 1. The package
 
-This is watchtext **Lite**: it reads the captions of videos and needs about 150 MB. (A bigger edition, Full, is only
-planned and cannot be installed.)
+watchtext reads the captions of videos and needs about 150 MB. (A bigger edition, Extra, is only an idea and cannot be installed.)
 
 Below, `PACKAGE` stands for this address. Keep the quotes, because it contains spaces:
 
 ```text
-"watchtext @ https://github.com/Bush3ro/watchtext/archive/refs/tags/v0.1.1.zip"
+"watchtext @ https://github.com/Bush3ro/watchtext/archive/refs/tags/v0.1.2.zip"
 ```
 
 ## 2. Make sure uv is there
@@ -47,7 +46,7 @@ If the user wants the files on another drive, set `WATCHTEXT_HOME` to a folder t
 To set a folder, add `--env WATCHTEXT_HOME=<folder>` (Gemini and Grok: `-e WATCHTEXT_HOME=<folder>`) before the name in Gemini and
 after the name in the others.
 
-**Claude Desktop:** the user downloads [watchtext-lite.mcpb](https://github.com/Bush3ro/watchtext/releases/latest/download/watchtext-lite.mcpb), opens
+**Claude Desktop:** the user downloads [watchtext.mcpb](https://github.com/Bush3ro/watchtext/releases/latest/download/watchtext.mcpb), opens
 **Settings → Extensions** in Claude Desktop, drags the file into that window (or uses **Advanced settings → Install Extension…**) and presses Install.
 Double-clicking the file often does not work on Windows.
 Claude shows a red warning first, as for every extension that Anthropic has not checked. This file always keeps its data in `.watchtext` in the
@@ -64,7 +63,7 @@ home folder. For another folder use the JSON below instead, with `"env": {"WATCH
   "mcpServers": {
     "watchtext": {
       "command": "uvx",
-      "args": ["--from", "watchtext @ https://github.com/Bush3ro/watchtext/archive/refs/tags/v0.1.1.zip", "watchtext"]
+      "args": ["--from", "watchtext @ https://github.com/Bush3ro/watchtext/archive/refs/tags/v0.1.2.zip", "watchtext"]
     }
   }
 }
@@ -74,7 +73,7 @@ Windows apps started from the desktop may not find `uvx`. Then use its full path
 
 ## 5. Finish
 
-- Read https://raw.githubusercontent.com/Bush3ro/watchtext/v0.1.1/FOR_AI.md once and follow its part 1 together with the user.
+- Read https://raw.githubusercontent.com/Bush3ro/watchtext/v0.1.2/FOR_AI.md once and follow its part 1 together with the user.
 - Ask the user to restart the client, and then to try: *"Summarise https://www.youtube.com/watch?v=o4FSg-90XlA"* (a short NASA film).
 - Tell them where the files are, and that videos without captions give an error.
 - Do not turn off permission prompts for them. If they ask, all tools except `manage_transcripts` only read.
