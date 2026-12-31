@@ -12,18 +12,6 @@
 > **watchtext es una herramienta para agentes de IA, no una aplicación para personas.** La instalas una vez y después solo hablas con tu IA:
 > pega un enlace o pídele que investigue un tema. La IA ejecuta watchtext, lee el vídeo y te responde.
 
-## Lite y Full
-
-Esta es la edición **Lite**. También existe una más grande, **Full**, pero **todavía estoy trabajando en ella** y aún no está publicada.
-
-|  | **Lite** (esta) | **Full** (en preparación) |
-|---|---|---|
-| Vídeos con subtítulos | ✅ unos segundos | ✅ igual |
-| Vídeos sin subtítulos | un error claro | reconocimiento de voz en tu ordenador |
-| Ver la imagen | – | fotogramas del vídeo |
-| Espacio en disco | unos 100 MB | alrededor de 1 GB |
-| Tarjeta gráfica | no hace falta | opcional, lo acelera |
-
 ## Instalación
 
 **Deja que lo haga tu IA** (Claude Code, Codex, Gemini CLI, Grok). Envíale esto:
@@ -35,6 +23,20 @@ Install watchtext for me by following https://raw.githubusercontent.com/Bush3ro/
 **Claude Desktop:** descarga [watchtext-lite.mcpb](https://github.com/Bush3ro/watchtext/releases/latest/download/watchtext-lite.mcpb), abre **Settings → Extensions**, arrastra el archivo a esa ventana e instálalo. No hagas doble clic: Windows a menudo no sabe abrirlo.
 
 No funciona en el móvil ni en el navegador, porque watchtext trabaja en tu ordenador.
+
+## Lite y Full
+
+Esta es la edición **Lite**. También **planeo** una más grande, **Full**, para tus propias grabaciones y para pódcasts. No descargará el sonido
+ni la imagen de YouTube y TikTok. Todavía no está publicada y puede cambiar. **¿La quieres? [Dímelo en Discussions](https://github.com/Bush3ro/watchtext/discussions).**
+
+|  | **Lite** (esta) | **Full** (planeada) |
+|---|---|---|
+| Vídeos con subtítulos | ✅ unos segundos | ✅ igual |
+| YouTube y TikTok sin subtítulos | un error claro | un error claro |
+| Tus propias grabaciones y vídeos | – | reconocimiento de voz y fotogramas |
+| Pódcasts | – | reconocimiento de voz |
+| Espacio en disco | unos 100 MB | alrededor de 1 GB |
+| Tarjeta gráfica | no hace falta | opcional, lo acelera |
 
 ## ¿Algo no funciona?
 

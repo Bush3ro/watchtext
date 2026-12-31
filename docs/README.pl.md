@@ -10,18 +10,6 @@
 > **watchtext to narzędzie dla agentów AI, a nie aplikacja dla ludzi.** Instalujesz raz, a potem po prostu rozmawiasz ze swoją AI:
 > wklejasz link albo prosisz o zbadanie tematu. AI sama uruchamia watchtext, czyta film i odpowiada.
 
-## Lite i Full
-
-To jest wersja **Lite**. Istnieje też większa, **Full**, ale **jeszcze nad nią pracuję** i nie jest wydana.
-
-|  | **Lite** (ta) | **Full** (w przygotowaniu) |
-|---|---|---|
-| Filmy z napisami | ✅ kilka sekund | ✅ tak samo |
-| Filmy bez napisów | jasny błąd | rozpoznawanie mowy na Twoim komputerze |
-| Podgląd obrazu | – | klatki z filmu |
-| Miejsce na dysku | ok. 100 MB | ok. 1 GB |
-| Karta graficzna | niepotrzebna | opcjonalna, przyspiesza |
-
 ## Instalacja
 
 **Niech zrobi to Twoja AI** (Claude Code, Codex, Gemini CLI, Grok). Wyślij jej:
@@ -35,6 +23,20 @@ Install watchtext for me by following https://raw.githubusercontent.com/Bush3ro/
 **Co musi być włączone:** komputer i aplikacja z AI (np. Claude Desktop, Claude Code albo Codex) na tym samym komputerze. Na stronach takich jak
 claude.ai i chatgpt.com, na telefonie i w sesjach w chmurze watchtext nie zadziała, bo nie mają one dostępu do Twojego komputera. Każda aplikacja
 potrzebuje osobnego podłączenia. Po instalacji zamknij aplikację całkowicie, otwórz ją ponownie i zacznij nowy czat.
+
+## Lite i Full
+
+To jest **Lite**. **Planuję** też większą wersję, **Full**, do Twoich własnych nagrań i podcastów. Nie będzie pobierać dźwięku ani obrazu
+z YouTube i TikToka. Nie jest jeszcze wydana i może się zmienić. **Chcesz ją? [Napisz w Discussions](https://github.com/Bush3ro/watchtext/discussions).**
+
+|  | **Lite** (ta) | **Full** (plan) |
+|---|---|---|
+| Filmy z napisami | ✅ kilka sekund | ✅ tak samo |
+| YouTube i TikTok bez napisów | jasny błąd | jasny błąd |
+| Własne nagrania i filmy z dysku | – | rozpoznawanie mowy i klatki |
+| Podcasty | – | rozpoznawanie mowy |
+| Miejsce na dysku | ok. 100 MB | ok. 1 GB |
+| Karta graficzna | niepotrzebna | opcjonalna, przyspiesza |
 
 ## Coś nie działa?
 

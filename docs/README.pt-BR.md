@@ -12,18 +12,6 @@
 > **watchtext é uma ferramenta para agentes de IA, não um aplicativo para pessoas.** Você instala uma vez e depois só conversa com a sua IA:
 > cole um link ou peça para pesquisar um assunto. A IA executa o watchtext, lê o vídeo e responde.
 
-## Lite e Full
-
-Esta é a edição **Lite**. Também existe uma maior, **Full**, mas **ainda estou trabalhando nela** e ela ainda não foi lançada.
-
-|  | **Lite** (esta) | **Full** (em preparação) |
-|---|---|---|
-| Vídeos com legendas | ✅ alguns segundos | ✅ igual |
-| Vídeos sem legendas | um erro claro | reconhecimento de fala no seu computador |
-| Ver a imagem | – | quadros do vídeo |
-| Espaço em disco | cerca de 100 MB | cerca de 1 GB |
-| Placa de vídeo | não precisa | opcional, acelera |
-
 ## Instalação
 
 **Deixe a sua IA instalar** (Claude Code, Codex, Gemini CLI, Grok). Envie isto:
@@ -35,6 +23,20 @@ Install watchtext for me by following https://raw.githubusercontent.com/Bush3ro/
 **Claude Desktop:** baixe [watchtext-lite.mcpb](https://github.com/Bush3ro/watchtext/releases/latest/download/watchtext-lite.mcpb), abra **Settings → Extensions**, arraste o arquivo para essa janela e instale. Não clique duas vezes: o Windows muitas vezes não sabe abri-lo.
 
 Não funciona no celular nem no navegador, porque o watchtext roda no seu computador.
+
+## Lite e Full
+
+Esta é a edição **Lite**. Também **planejo** uma maior, **Full**, para as suas próprias gravações e para podcasts. Ela não vai baixar o som nem a
+imagem do YouTube e do TikTok. Ainda não foi lançada e pode mudar. **Você usaria? [Me diga em Discussions](https://github.com/Bush3ro/watchtext/discussions).**
+
+|  | **Lite** (esta) | **Full** (planejada) |
+|---|---|---|
+| Vídeos com legendas | ✅ alguns segundos | ✅ igual |
+| YouTube e TikTok sem legendas | um erro claro | um erro claro |
+| Suas próprias gravações e vídeos | – | reconhecimento de fala e quadros |
+| Podcasts | – | reconhecimento de fala |
+| Espaço em disco | cerca de 100 MB | cerca de 1 GB |
+| Placa de vídeo | não precisa | opcional, acelera |
 
 ## Algo não funciona?
 

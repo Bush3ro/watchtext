@@ -7,10 +7,13 @@
 The complete text of YouTube and TikTok videos, for AI agents. Free, on your own computer, no API keys.
 
 [![tests](https://github.com/Bush3ro/watchtext/actions/workflows/ci.yml/badge.svg)](https://github.com/Bush3ro/watchtext/actions/workflows/ci.yml)
+[![release](https://img.shields.io/github/v/release/Bush3ro/watchtext)](https://github.com/Bush3ro/watchtext/releases/latest)
 [![license](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![MCP](https://img.shields.io/badge/works%20with-Claude%20%C2%B7%20Codex%20%C2%B7%20Gemini%20%C2%B7%20Grok-8a2be2)](#install)
 
 **English** · [Polski](docs/README.pl.md) · [Español](docs/README.es.md) · [Português](docs/README.pt-BR.md) · [简体中文](docs/README.zh-CN.md)
+
+**[Install](#install)** · **[What to ask](#what-you-can-ask-your-ai)** · **[Tools](#tools)** · **[Limits](#limits)** · **[Lite and Full](#lite-and-full)** · **[Help](#something-wrong-or-missing)**
 
 ![An AI answers a question about a 97 minute NASA documentary with links to the exact moments](docs/demo.gif)
 
@@ -29,21 +32,6 @@ The complete text of YouTube and TikTok videos, for AI agents. Free, on your own
 - *"Find out what people on YouTube say about Obsidian Bases and whether it is worth it."*
 - *"Where in this 3 hour podcast do they talk about pricing? Give me links to the moments."*
 
-## Lite and Full
-
-This is **Lite**. A bigger edition, **Full**, exists, but **I am still working on it** and it is not released yet.
-
-|  | **Lite** (this one) | **Full** (in the works) |
-|---|---|---|
-| Videos with captions | ✅ a few seconds | ✅ the same |
-| Videos without captions | a clear error | speech recognition on your computer |
-| Looking at the picture | – | still frames |
-| Disk space | about 100 MB | about 1 GB |
-| Graphics card | not needed | optional, makes it faster |
-
-Most videos where somebody talks have captions, so Lite is enough for most people. Want to know when Full is ready? Watch this repository
-(**Watch → Custom → Releases**).
-
 ## Install
 
 ### Let your AI do it
@@ -61,10 +49,14 @@ Install watchtext for me by following https://raw.githubusercontent.com/Bush3ro/
 2. In Claude Desktop open **Settings → Extensions** and drag the file into that window. Or use **Advanced settings → Install Extension…** there.
 3. Press Install, then start a new chat.
 
-Claude shows a red warning that the extension can access everything on your computer. It shows this for extensions that Anthropic has not checked,
-and it is true: watchtext is a normal program. The code is short, so read it first or ask your AI to.
+You do not need Python or anything else.
 
-You do not need Python or anything else. Do not double-click the file: Windows often does not know what to do with it and offers other programs.
+> [!TIP]
+> Do not double-click the file. Windows often does not know what to do with it and offers other programs.
+
+> [!IMPORTANT]
+> Claude shows a red warning that the extension can access everything on your computer. It shows this for extensions that Anthropic has not
+> checked, and it is true: watchtext is a normal program. The code is short, so read it first or ask your AI to.
 
 ### By hand
 
@@ -121,6 +113,23 @@ watchtext Lite never downloads the video or its sound, and it never runs the cod
 - Captions mishear names and numbers. Ask the AI to check what matters.
 - Used on Windows 11 and Ubuntu 24.04. The automatic tests also pass on macOS, but I have no Mac to try it on real videos.
 - Tested in real conversations with Claude Code. With Codex, Gemini CLI and Grok I only checked the install commands, and that Gemini and Grok connect. Reports are welcome.
+
+## Lite and Full
+
+This is **Lite**. I am also **planning** a bigger edition, **Full**, for your own recordings and for podcasts. It will not download sound or
+pictures from YouTube and TikTok. It is not released yet and may still change.
+
+|  | **Lite** (this one) | **Full** (planned) |
+|---|---|---|
+| Videos with captions | ✅ a few seconds | ✅ the same |
+| YouTube and TikTok without captions | a clear error | a clear error |
+| Your own recordings and video files | – | speech recognition and still frames |
+| Podcasts | – | speech recognition |
+| Disk space | about 100 MB | about 1 GB |
+| Graphics card | not needed | optional, makes it faster |
+
+Most videos where somebody talks have captions, so Lite is enough for most people. **Would you use Full? [Tell me in Discussions](https://github.com/Bush3ro/watchtext/discussions)**,
+because that decides whether I build it.
 
 ## Something wrong, or missing?
 
