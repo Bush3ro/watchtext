@@ -32,7 +32,7 @@ Esta é a edição **Lite**. Também existe uma maior, **Full**, mas **ainda est
 Install watchtext for me by following https://raw.githubusercontent.com/Bush3ro/watchtext/v0.1.0/INSTALL.md
 ```
 
-**Claude Desktop:** baixe [watchtext-lite.mcpb](https://github.com/Bush3ro/watchtext/releases/latest/download/watchtext-lite.mcpb), clique duas vezes e instale.
+**Claude Desktop:** baixe [watchtext-lite.mcpb](https://github.com/Bush3ro/watchtext/releases/latest/download/watchtext-lite.mcpb), abra **Settings → Extensions**, arraste o arquivo para essa janela e instale. Não clique duas vezes: o Windows muitas vezes não sabe abri-lo.
 
 Não funciona no celular nem no navegador, porque o watchtext roda no seu computador.
 

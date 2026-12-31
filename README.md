@@ -57,8 +57,11 @@ Install watchtext for me by following https://raw.githubusercontent.com/Bush3ro/
 
 ### Claude Desktop: one file
 
-Download [**watchtext-lite.mcpb**](https://github.com/Bush3ro/watchtext/releases/latest/download/watchtext-lite.mcpb), double-click it and press Install.
-You do not need Python or anything else. This file is new: it starts correctly in my tests, but tell me if the installation fails for you.
+1. Download [**watchtext-lite.mcpb**](https://github.com/Bush3ro/watchtext/releases/latest/download/watchtext-lite.mcpb).
+2. In Claude Desktop open **Settings → Extensions** and drag the file into that window. Or use **Advanced settings → Install Extension…** there.
+3. Press Install, then start a new chat.
+
+You do not need Python or anything else. Do not double-click the file: Windows often does not know what to do with it and offers other programs.
 
 ### By hand
 

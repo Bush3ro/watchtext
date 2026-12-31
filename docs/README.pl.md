@@ -30,7 +30,7 @@ To jest wersja **Lite**. Istnieje też większa, **Full**, ale **jeszcze nad ni�
 Install watchtext for me by following https://raw.githubusercontent.com/Bush3ro/watchtext/v0.1.0/INSTALL.md
 ```
 
-**Claude Desktop:** pobierz [watchtext-lite.mcpb](https://github.com/Bush3ro/watchtext/releases/latest/download/watchtext-lite.mcpb), kliknij dwa razy i wybierz instalację.
+**Claude Desktop:** pobierz [watchtext-lite.mcpb](https://github.com/Bush3ro/watchtext/releases/latest/download/watchtext-lite.mcpb), otwórz **Settings → Extensions** i przeciągnij plik na to okno. Potem kliknij instalację. Nie klikaj pliku dwa razy, bo Windows często nie wie, czym go otworzyć.
 
 **Co musi być włączone:** komputer i aplikacja z AI (np. Claude Desktop, Claude Code albo Codex) na tym samym komputerze. Na stronach takich jak
 claude.ai i chatgpt.com, na telefonie i w sesjach w chmurze watchtext nie zadziała, bo nie mają one dostępu do Twojego komputera. Każda aplikacja

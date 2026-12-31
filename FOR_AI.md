@@ -34,7 +34,7 @@ Every app needs its own connection. watchtext in Claude Code does not appear in 
 
 | Where | How |
 |---|---|
-| Claude Desktop, normal chat | Double-click the `.mcpb` file from the [newest release](https://github.com/Bush3ro/watchtext/releases/latest), press Install, open a **new** chat |
+| Claude Desktop, normal chat | Download the `.mcpb` file from the [newest release](https://github.com/Bush3ro/watchtext/releases/latest), open **Settings → Extensions**, drag the file into that window, press Install, open a **new** chat |
 | Claude Code, Codex, Gemini CLI, Grok | One command each, in step 4 of [INSTALL.md](INSTALL.md) |
 | Cursor, VS Code and others | The JSON block in [INSTALL.md](INSTALL.md) |
 | claude.ai, chatgpt.com, gemini.google.com, grok.com, phone apps | Not possible. They run on servers that cannot start a program on the user's computer |
@@ -51,6 +51,8 @@ Warn them when you see one coming. Do not read them the whole list.
 - **Using the browser or the phone** and wondering why it does not work. It needs the app on their computer.
 - **Closing the app or letting the computer sleep** while you are still working on a video. The work stops and has to start again.
 - **Using a cloud session** (for example Claude Code on the web). It runs on another computer, where watchtext is not installed.
+- **Double-clicking the `.mcpb` file.** Windows often offers 7-Zip, Notepad or other programs. They cannot install it: close that window and drag the
+  file into Settings → Extensions.
 - **Installing it twice**, for example as a `.mcpb` file and by command in the same app. You then see every tool twice. Keep one.
 - **Deleting the `.watchtext` folder.** It holds their saved transcripts.
 - **Asking about something that is only visible on screen.** This edition reads the captions, it does not see the picture.

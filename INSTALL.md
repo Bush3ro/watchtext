@@ -47,8 +47,9 @@ If the user wants the files on another drive, set `WATCHTEXT_HOME` to a folder t
 To set a folder, add `--env WATCHTEXT_HOME=<folder>` (Gemini and Grok: `-e WATCHTEXT_HOME=<folder>`) before the name in Gemini and
 after the name in the others.
 
-**Claude Desktop:** the user double-clicks
-[watchtext-lite.mcpb](https://github.com/Bush3ro/watchtext/releases/latest/download/watchtext-lite.mcpb).
+**Claude Desktop:** the user downloads [watchtext-lite.mcpb](https://github.com/Bush3ro/watchtext/releases/latest/download/watchtext-lite.mcpb), opens
+**Settings → Extensions** in Claude Desktop, drags the file into that window (or uses **Advanced settings → Install Extension…**) and presses Install.
+Double-clicking the file often does not work on Windows.
 
 **Claude Code, as a plugin:** `/plugin marketplace add Bush3ro/watchtext`, then `/plugin install watchtext@watchtext`.
 
