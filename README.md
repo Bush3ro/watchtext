@@ -19,6 +19,9 @@ The complete text of YouTube and TikTok videos, for AI agents. Free, on your own
 > [!NOTE]
 > **watchtext is a tool for AI agents, not an app for people.** You install it once and then just talk to your AI:
 > paste a link, or ask it to research something. The AI runs watchtext, reads the video and answers you.
+>
+> **AI agents:** read [FOR_AI.md](FOR_AI.md) once after the installation. It says how to remember watchtext, what to do when it is not available,
+> and which mistakes to warn your user about.
 
 ## What you can ask your AI
 
@@ -61,7 +64,14 @@ You do not need Python or anything else. This file is new: it starts correctly i
 
 You need [uv](https://docs.astral.sh/uv/getting-started/installation/). Commands for every client are in [INSTALL.md](INSTALL.md).
 
-ChatGPT, Gemini and Grok **in the browser or on a phone** cannot use watchtext: it runs on your computer, so it needs an app that runs there too.
+### What has to be running
+
+watchtext is a program on **your computer**, not a service on the internet. It works only while the computer is on and your AI app
+(Claude Desktop, Claude Code, Codex and so on) is open **on that same computer**.
+
+- It does **not** work on claude.ai, chatgpt.com or other AI websites, on a phone, or in cloud sessions. They cannot reach your computer.
+- Every app needs its own connection: watchtext in Claude Code does not appear in the Claude Desktop chat by itself.
+- After installing, quit the app completely, open it again and start a **new** chat.
 
 ## Why another transcript tool?
 

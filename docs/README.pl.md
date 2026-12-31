@@ -32,7 +32,9 @@ Install watchtext for me by following https://raw.githubusercontent.com/Bush3ro/
 
 **Claude Desktop:** pobierz [watchtext-lite.mcpb](https://github.com/Bush3ro/watchtext/releases/latest/download/watchtext-lite.mcpb), kliknij dwa razy i wybierz instalację.
 
-Nie działa na telefonie ani w przeglądarce, bo watchtext pracuje na Twoim komputerze.
+**Co musi być włączone:** komputer i aplikacja z AI (np. Claude Desktop, Claude Code albo Codex) na tym samym komputerze. Na stronach takich jak
+claude.ai i chatgpt.com, na telefonie i w sesjach w chmurze watchtext nie zadziała, bo nie mają one dostępu do Twojego komputera. Każda aplikacja
+potrzebuje osobnego podłączenia. Po instalacji zamknij aplikację całkowicie, otwórz ją ponownie i zacznij nowy czat.
 
 ## Coś nie działa?
 

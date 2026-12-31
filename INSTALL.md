@@ -71,6 +71,7 @@ Windows apps started from the desktop may not find `uvx`. Then use its full path
 
 ## 5. Finish
 
+- Read https://raw.githubusercontent.com/Bush3ro/watchtext/v0.1.0/FOR_AI.md once and follow its part 1 together with the user.
 - Ask the user to restart the client, and then to try: *"Summarise https://www.youtube.com/watch?v=o4FSg-90XlA"* (a short NASA film).
 - Tell them where the files are, and that videos without captions give an error.
 - Do not turn off permission prompts for them. If they ask, all tools except `manage_transcripts` only read.
