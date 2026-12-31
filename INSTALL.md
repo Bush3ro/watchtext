@@ -50,6 +50,8 @@ after the name in the others.
 **Claude Desktop:** the user downloads [watchtext-lite.mcpb](https://github.com/Bush3ro/watchtext/releases/latest/download/watchtext-lite.mcpb), opens
 **Settings → Extensions** in Claude Desktop, drags the file into that window (or uses **Advanced settings → Install Extension…**) and presses Install.
 Double-clicking the file often does not work on Windows.
+Claude shows a red warning first, as for every extension that Anthropic has not checked. This file always keeps its data in `.watchtext` in the
+home folder. For another folder use the JSON below instead, with `"env": {"WATCHTEXT_HOME": "<folder>"}`.
 
 **Claude Code, as a plugin:** `/plugin marketplace add Bush3ro/watchtext`, then `/plugin install watchtext@watchtext`.
 

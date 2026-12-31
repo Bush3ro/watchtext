@@ -35,12 +35,9 @@ def bundle():
             "mcp_config": {
                 "command": "uv",
                 "args": ["run", "--directory", "${__dirname}", "src/main.py"],
-                "env": {"WATCHTEXT_HOME": "${user_config.folder}"},
             },
         },
-        "user_config": {"folder": {
-            "type": "directory", "title": "Folder for transcripts",
-            "description": "Where watchtext keeps its files.", "default": "${HOME}/.watchtext", "required": True}},
+        # No user_config: Claude Desktop leaves an extension with a required field switched off, and does not expand ${HOME} in defaults.
         "tools": [{"name": n, "description": d} for n, d in TOOLS.items()],
         "keywords": project["keywords"],
         "license": "MIT",

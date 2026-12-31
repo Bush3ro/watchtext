@@ -61,6 +61,9 @@ Install watchtext for me by following https://raw.githubusercontent.com/Bush3ro/
 2. In Claude Desktop open **Settings → Extensions** and drag the file into that window. Or use **Advanced settings → Install Extension…** there.
 3. Press Install, then start a new chat.
 
+Claude shows a red warning that the extension can access everything on your computer. It shows this for extensions that Anthropic has not checked,
+and it is true: watchtext is a normal program. The code is short, so read it first or ask your AI to.
+
 You do not need Python or anything else. Do not double-click the file: Windows often does not know what to do with it and offers other programs.
 
 ### By hand
