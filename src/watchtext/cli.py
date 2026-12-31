@@ -91,7 +91,7 @@ def main():
             return 0
         if core.addon() and command in core.addon().COMMANDS:
             return core.addon().COMMANDS[command](rest)
-    except core.Failure as e:
+    except (core.Failure, OSError) as e:
         print(f"ERROR {e}", file=sys.stderr)
         return 1
     print(USAGE + (core.addon().USAGE if core.addon() else ""))

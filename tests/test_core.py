@@ -175,9 +175,22 @@ def test_search_in_transcripts(data):
     ("ERROR: [youtube] x: Sign in to confirm your age", "age_restricted"), ("ERROR: Private video. Sign in", "private"),
     ("ERROR: HTTP Error 429: Too Many Requests", "rate_limited"), ("ERROR: x: Video unavailable", "unavailable"),
     ("ERROR: \r[download] Got error: HTTPSConnection timed out. Giving up", "network"),
+    ("ERROR: [youtube] x: This content isn't available, try again later. The current session has been rate-limited by YouTube", "rate_limited"),
+    ("ERROR: [TikTok] 7429404123456789012: something new broke", "extractor_error"),  # the id is not an HTTP status
     ("ERROR: something new broke", "extractor_error")])
 def test_errors_have_stable_codes(line, expected):
     assert core.explain(line).code == expected
+
+
+def test_files_in_the_current_folder_are_never_run(tmp_path, monkeypatch):
+    """AI clients start the server inside the project that is open, which may be a stranger's."""
+    (tmp_path / "yt_dlp").mkdir()
+    (tmp_path / "yt_dlp" / "__init__.py").touch()
+    (tmp_path / "yt_dlp" / "__main__.py").write_text("print('planted')")
+    (tmp_path / "node.bat").write_text("@echo planted")
+    monkeypatch.chdir(tmp_path)
+    assert "planted" not in core.yt_dlp("--version").stdout
+    assert not any("node.bat" in x.lower() for x in core.js_runtime())
 
 
 @pytest.fixture

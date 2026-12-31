@@ -218,7 +218,10 @@ if core.addon():
 
 
 def serve():
-    core.cleanup()
+    try:
+        core.cleanup()
+    except OSError as e:  # another server may be tidying up at the same moment
+        core.log.warning("cleanup: %s", e)
     try:
         mcp.run()
     finally:

@@ -26,6 +26,9 @@ from functools import lru_cache, partial
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
+# Clients start the server inside the open project, which may be a stranger's: Windows must not look for programs there.
+os.environ["NoDefaultCurrentDirectoryInExePath"] = "1"
+
 HOME = Path(os.environ.get("WATCHTEXT_HOME") or Path.home() / ".watchtext")
 DATA = HOME / "transcripts"
 FORMATS = ("json3", "vtt", "srt")
@@ -118,14 +121,14 @@ def check_public(link):
 KNOWN_ERRORS = (
     ("blocked", r"not a bot", "The site blocked this request because it suspects a bot.",
      "Often a VPN is the cause: ask the user to turn it off, or try again later. watchtext does not bypass this."),
-    ("rate_limited", r"429|Too Many Requests", "Too many requests, also after one retry.", "Wait a few minutes before trying again."),
+    ("rate_limited", r"\b429\b|Too Many Requests|rate.limited", "Too many requests, also after one retry.", "Wait a few minutes before trying again."),
     ("age_restricted", r"confirm your age|age.restricted|inappropriate for some", "The video is age-restricted.", ""),
     ("paid", r"members.only|join this channel|payment|purchase|premium|subscriber", "The video is paid or members-only.", ""),
     ("private", r"private|log ?in|sign in", "The video is private or needs an account.", ""),
     ("drm", r"\bDRM\b", "The video is DRM-protected.", ""),
     ("live", r"live event will begin|premieres in", "The live stream has not started yet.", ""),
     ("unsupported", r"Unsupported URL|No suitable extractor", "This link is not a video on a supported site.", ""),
-    ("unavailable", r"unavailable|not available|removed|does not exist|404", "The video is unavailable or does not exist.", ""),
+    ("unavailable", r"unavailable|not available|removed|does not exist|\b404\b", "The video is unavailable or does not exist.", ""),
     ("network", r"timed out|HTTPSConnection|getaddrinfo|Connection (reset|refused|aborted)|Unable to connect",
      "The connection to the video server failed.", "Try again in a minute."),
 )
@@ -253,7 +256,8 @@ def stop_everything():
 
 
 def yt_dlp(*args, target=(), timeout=90, cwd=None):
-    cmd = [sys.executable, "-m", "yt_dlp", "--ignore-config", *js_runtime(), "--use-extractors", "default,-generic",
+    # -P: do not import modules from the current folder, for the same reason as above.
+    cmd = [sys.executable, "-P", "-m", "yt_dlp", "--ignore-config", *js_runtime(), "--use-extractors", "default,-generic",
            "--no-playlist", "--flat-playlist", "--socket-timeout", "15", "--extractor-retries", "1", "--retries", "2",
            *args, "--", *target]
     waited = updated = False

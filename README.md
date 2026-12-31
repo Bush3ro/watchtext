@@ -116,6 +116,7 @@ watchtext Lite never downloads the video or its sound.
 
 - Tested with YouTube and TikTok. Other sites that yt-dlp knows may work.
 - It refuses private, paid, age-restricted and DRM-protected videos and stops when a site asks for a login or suspects a bot. The AI gets a clear error.
+- With a VPN, YouTube often takes you for a bot and refuses. Turning the VPN off usually helps.
 - Videos without captions give a clear error. Many TikToks have none.
 - Captions mishear names and numbers. Ask the AI to check what matters.
 - Used on Windows 11 and Ubuntu 24.04. The automatic tests also pass on macOS, but I have no Mac to try it on real videos.
