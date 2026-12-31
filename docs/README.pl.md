@@ -27,7 +27,9 @@ potrzebuje osobnego podłączenia. Po instalacji zamknij aplikację całkowicie,
 ## Plan: Extra
 
 **Myślę o** większej wersji, **Extra**, do Twoich własnych nagrań i podcastów. Nie pobierałaby dźwięku ani obrazu z YouTube i TikToka.
-Na razie to tylko pomysł: nie jest wydana, może się zmienić albo nigdy nie powstać. **Chcesz ją? [Napisz w Discussions](https://github.com/Bush3ro/watchtext/discussions).**
+Na razie to tylko pomysł: nie jest wydana, może się zmienić albo nigdy nie powstać.
+
+**Chcesz, żebym wypuścił Extra? [Napisz do mnie w Discussions](https://github.com/Bush3ro/watchtext/discussions).** Im więcej osób poprosi, tym większa szansa.
 
 |  | **watchtext** | **Extra** (plan) |
 |---|---|---|

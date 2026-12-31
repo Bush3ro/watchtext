@@ -27,7 +27,9 @@ No funciona en el móvil ni en el navegador, porque watchtext trabaja en tu orde
 ## Idea: Extra
 
 **Estoy pensando en** una edición más grande, **Extra**, para tus propias grabaciones y para pódcasts. No descargaría el sonido ni la imagen de
-YouTube y TikTok. De momento es solo una idea: no está publicada y puede cambiar o no salir nunca. **¿La quieres? [Dímelo en Discussions](https://github.com/Bush3ro/watchtext/discussions).**
+YouTube y TikTok. De momento es solo una idea: no está publicada y puede cambiar o no salir nunca.
+
+**¿Quieres que publique Extra? [Escríbeme en Discussions](https://github.com/Bush3ro/watchtext/discussions).** Cuantas más personas la pidan, más probable será.
 
 |  | **watchtext** | **Extra** (idea) |
 |---|---|---|

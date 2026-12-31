@@ -27,7 +27,9 @@ watchtext 在你的电脑上运行，所以不能在手机或浏览器里使用�
 ## 设想：Extra
 
 我正在**考虑**推出更大的 **Extra** 版，用于处理你自己的录音、录像和播客。它不会下载 YouTube 和 TikTok 的声音或画面。
-目前这只是一个想法：尚未发布，可能会改变，也可能永远不会推出。**你想要它吗？[请在 Discussions 告诉我](https://github.com/Bush3ro/watchtext/discussions)。**
+目前这只是一个想法：尚未发布，可能会改变，也可能永远不会推出。
+
+**希望我发布 Extra 吗？[请在 Discussions 给我留言](https://github.com/Bush3ro/watchtext/discussions)。** 想要的人越多，发布的可能性就越大。
 
 |  | **watchtext** | **Extra**（设想） |
 |---|---|---|

@@ -130,8 +130,9 @@ YouTube and TikTok. It is only an idea so far: it is not released, and it may ch
 | Disk space | about 150 MB | about 1 GB |
 | Graphics card | not needed | optional, makes it faster |
 
-Most videos where somebody talks have captions, so watchtext is enough for most people. **Would you use Extra? [Tell me in Discussions](https://github.com/Bush3ro/watchtext/discussions)**,
-because that decides whether I build it.
+Most videos where somebody talks have captions, so watchtext is enough for most people.
+
+**Do you want me to release Extra? [Write to me in Discussions](https://github.com/Bush3ro/watchtext/discussions).** The more people ask, the more likely it is.
 
 ## Something wrong, or missing?
 

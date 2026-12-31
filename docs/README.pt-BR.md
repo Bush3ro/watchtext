@@ -27,7 +27,9 @@ Não funciona no celular nem no navegador, porque o watchtext roda no seu comput
 ## Ideia: Extra
 
 **Estou pensando em** uma edição maior, **Extra**, para as suas próprias gravações e para podcasts. Ela não baixaria o som nem a imagem do
-YouTube e do TikTok. Por enquanto é só uma ideia: não foi lançada e pode mudar ou nunca sair. **Você usaria? [Me diga em Discussions](https://github.com/Bush3ro/watchtext/discussions).**
+YouTube e do TikTok. Por enquanto é só uma ideia: não foi lançada e pode mudar ou nunca sair.
+
+**Quer que eu lance a Extra? [Escreva para mim em Discussions](https://github.com/Bush3ro/watchtext/discussions).** Quanto mais pessoas pedirem, maior a chance.
 
 |  | **watchtext** | **Extra** (ideia) |
 |---|---|---|
