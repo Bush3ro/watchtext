@@ -57,6 +57,7 @@ Warn them when you see one coming. Do not read them the whole list.
 - **Deleting the `.watchtext` folder.** It holds their saved transcripts.
 - **Asking about something that is only visible on screen.** This edition reads the captions, it does not see the picture.
 - **Videos without captions**, music, private, paid, age-restricted or live videos. These give an error, and that is not a fault.
+- **Using a VPN.** Many people share its address, so YouTube often takes it for a bot and refuses (`[blocked]`). Turning the VPN off usually helps.
 - **Many long videos at once.** Reading them uses up a lot of the user's AI limit, and the site may block them for a while. Say so before
   you start, and suggest the most promising ones.
 - **Trusting names, numbers and quotes blindly.** Automatic captions mishear them. Check what matters in another source.

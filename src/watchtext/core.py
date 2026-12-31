@@ -117,7 +117,7 @@ def check_public(link):
 
 KNOWN_ERRORS = (
     ("blocked", r"not a bot", "The site blocked this request because it suspects a bot.",
-     "Tell the user and try again later. watchtext does not bypass this."),
+     "Often a VPN is the cause: ask the user to turn it off, or try again later. watchtext does not bypass this."),
     ("rate_limited", r"429|Too Many Requests", "Too many requests, also after one retry.", "Wait a few minutes before trying again."),
     ("age_restricted", r"confirm your age|age.restricted|inappropriate for some", "The video is age-restricted.", ""),
     ("paid", r"members.only|join this channel|payment|purchase|premium|subscriber", "The video is paid or members-only.", ""),

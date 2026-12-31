@@ -94,7 +94,7 @@ Run `watchtext doctor` as in step 3.
 | Problem | What to do |
 |---|---|
 | The client says the server did not start in time | Do step 3 again and restart the client. Codex: `startup_timeout_sec = 60` under `[mcp_servers.watchtext]` in `~/.codex/config.toml` |
-| `[blocked]` or `[rate_limited]` | The site limits this internet connection. Wait; do not try to get around it |
+| `[blocked]` or `[rate_limited]` | The site limits this internet connection, often because of a VPN. Ask the user to turn the VPN off, or wait; do not try to get around it |
 | Anything else | Offer to write a report for https://github.com/Bush3ro/watchtext/issues/new/choose and let the user send it |
 
 The log is `server.log` in the `WATCHTEXT_HOME` folder.
