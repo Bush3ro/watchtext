@@ -15,7 +15,7 @@ and cannot be installed yet.)
 Below, `PACKAGE` stands for this address. Keep the quotes, because it contains spaces:
 
 ```text
-"watchtext @ https://github.com/Bush3ro/watchtext/archive/refs/tags/v0.1.0.zip"
+"watchtext @ https://github.com/Bush3ro/watchtext/archive/refs/tags/v0.1.1.zip"
 ```
 
 ## 2. Make sure uv is there
@@ -31,7 +31,7 @@ uvx --from PACKAGE watchtext doctor
 ```
 
 Do not skip this. The first run downloads the packages, which can take longer than the 10 seconds some clients wait for a server to start.
-Every line should say `[ok]` (a `[note]` is fine).
+Every line should say `[ok]`.
 
 If the user wants the files on another drive, set `WATCHTEXT_HOME` to a folder there, both for this command and in step 4.
 
@@ -64,7 +64,7 @@ home folder. For another folder use the JSON below instead, with `"env": {"WATCH
   "mcpServers": {
     "watchtext": {
       "command": "uvx",
-      "args": ["--from", "watchtext @ https://github.com/Bush3ro/watchtext/archive/refs/tags/v0.1.0.zip", "watchtext"]
+      "args": ["--from", "watchtext @ https://github.com/Bush3ro/watchtext/archive/refs/tags/v0.1.1.zip", "watchtext"]
     }
   }
 }
@@ -74,7 +74,7 @@ Windows apps started from the desktop may not find `uvx`. Then use its full path
 
 ## 5. Finish
 
-- Read https://raw.githubusercontent.com/Bush3ro/watchtext/v0.1.0/FOR_AI.md once and follow its part 1 together with the user.
+- Read https://raw.githubusercontent.com/Bush3ro/watchtext/v0.1.1/FOR_AI.md once and follow its part 1 together with the user.
 - Ask the user to restart the client, and then to try: *"Summarise https://www.youtube.com/watch?v=o4FSg-90XlA"* (a short NASA film).
 - Tell them where the files are, and that videos without captions give an error.
 - Do not turn off permission prompts for them. If they ask, all tools except `manage_transcripts` only read.

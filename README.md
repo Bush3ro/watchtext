@@ -52,7 +52,7 @@ Works in Claude Code, Codex, Gemini CLI, Grok and other agents that can run comm
 let the agent ask you before each command, and send this:
 
 ```text
-Install watchtext for me by following https://raw.githubusercontent.com/Bush3ro/watchtext/v0.1.0/INSTALL.md
+Install watchtext for me by following https://raw.githubusercontent.com/Bush3ro/watchtext/v0.1.1/INSTALL.md
 ```
 
 ### Claude Desktop: one file
@@ -105,7 +105,7 @@ There is also a command line for agents without MCP: `watchtext get <link>`. See
 <a name="downloads"></a>
 ## What it downloads and what it keeps
 
-watchtext Lite never downloads the video or its sound.
+watchtext Lite never downloads the video or its sound, and it never runs the code of YouTube's player that unlocks them.
 
 | What | From | Kept |
 |---|---|---|

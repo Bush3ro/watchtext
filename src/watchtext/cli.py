@@ -39,28 +39,21 @@ def doctor():
     addon = core.addon()
     ok = True
 
-    def line(name, check, needed=True):
+    def line(name, check):
         nonlocal ok
         try:
             print(f"[ok]   {name}: {check()}")
         except Exception as e:
-            ok = ok and not needed
-            print(f"[{'FAIL' if needed else 'note'}] {name}: {e}")
-
-    def runtime():
-        import shutil
-        found = core.js_runtime()
-        if found or shutil.which("deno") or addon:
-            return found[1] if found else "Deno"
-        raise RuntimeError("no Node 22+ or Deno. YouTube captions work without it today, but yt-dlp plans to need it")
+            ok = False
+            print(f"[FAIL] {name}: {e}")
 
     print(f"watchtext {__version__}, {'Full' if addon else 'Lite'} edition, Python {platform.python_version()}, {platform.platform()}")
     line("folder", lambda: core.HOME)
     line("yt-dlp", core.yt_dlp_version)
     line("mcp", lambda: importlib.metadata.version("mcp"))
-    line("JavaScript runtime", runtime, needed=False)
     line("YouTube", lambda: core.pick(core.fetch_info("https://www.youtube.com/watch?v=o4FSg-90XlA"))[0] + " captions found")
     if addon:
+        line("JavaScript runtime", lambda: (core.js_runtime() or ["", "Deno"])[1])
         line(*addon.check())
     return 0 if ok else 1
 

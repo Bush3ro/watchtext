@@ -29,7 +29,7 @@ Esta es la edición **Lite**. También existe una más grande, **Full**, pero **
 **Deja que lo haga tu IA** (Claude Code, Codex, Gemini CLI, Grok). Envíale esto:
 
 ```text
-Install watchtext for me by following https://raw.githubusercontent.com/Bush3ro/watchtext/v0.1.0/INSTALL.md
+Install watchtext for me by following https://raw.githubusercontent.com/Bush3ro/watchtext/v0.1.1/INSTALL.md
 ```
 
 **Claude Desktop:** descarga [watchtext-lite.mcpb](https://github.com/Bush3ro/watchtext/releases/latest/download/watchtext-lite.mcpb), abre **Settings → Extensions**, arrastra el archivo a esa ventana e instálalo. No hagas doble clic: Windows a menudo no sabe abrirlo.

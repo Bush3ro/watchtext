@@ -211,7 +211,10 @@ def update_yt_dlp(auto=False):
 
 
 def js_runtime():
-    """yt-dlp finds Deno by itself; apps started from a desktop often lack Node on PATH, so look for it."""
+    """Only an add-on needs YouTube's player code. Captions come without it, so Lite never downloads or runs it."""
+    if not addon():
+        return ["--no-js-runtimes", "--extractor-args", "youtube:player_skip=js"]
+    # yt-dlp finds Deno by itself; apps started from a desktop often lack Node on PATH, so look for it.
     node = shutil.which("node") or next((p for p in (
         r"C:\Program Files\nodejs\node.exe", "/opt/homebrew/bin/node", "/usr/local/bin/node") if os.path.exists(p)), None)
     return ["--js-runtimes", f"node:{node}"] if node else []

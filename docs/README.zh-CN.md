@@ -29,7 +29,7 @@
 **让你的 AI 来安装**（Claude Code、Codex、Gemini CLI、Grok）。把这句话发给它：
 
 ```text
-Install watchtext for me by following https://raw.githubusercontent.com/Bush3ro/watchtext/v0.1.0/INSTALL.md
+Install watchtext for me by following https://raw.githubusercontent.com/Bush3ro/watchtext/v0.1.1/INSTALL.md
 ```
 
 **Claude Desktop：** 下载 [watchtext-lite.mcpb](https://github.com/Bush3ro/watchtext/releases/latest/download/watchtext-lite.mcpb)，打开 **Settings → Extensions**，把文件拖到该窗口中并安装。不要双击文件：Windows 往往不知道用什么打开它。

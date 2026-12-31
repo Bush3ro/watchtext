@@ -182,7 +182,7 @@ def test_errors_have_stable_codes(line, expected):
     assert core.explain(line).code == expected
 
 
-def test_files_in_the_current_folder_are_never_run(tmp_path, monkeypatch):
+def test_files_in_the_current_folder_are_never_run(tmp_path, monkeypatch, ears):
     """AI clients start the server inside the project that is open, which may be a stranger's."""
     (tmp_path / "yt_dlp").mkdir()
     (tmp_path / "yt_dlp" / "__init__.py").touch()
@@ -191,6 +191,13 @@ def test_files_in_the_current_folder_are_never_run(tmp_path, monkeypatch):
     monkeypatch.chdir(tmp_path)
     assert "planted" not in core.yt_dlp("--version").stdout
     assert not any("node.bat" in x.lower() for x in core.js_runtime())
+
+
+def test_lite_never_runs_the_player_code_of_youtube(monkeypatch):
+    commands = []
+    monkeypatch.setattr(core, "run", lambda cmd, *a, **kw: commands.append(cmd) or subprocess.CompletedProcess(cmd, 0, "{}", ""))
+    core.yt_dlp("-J", target=["x"])
+    assert "--no-js-runtimes" in commands[0] and "youtube:player_skip=js" in commands[0]
 
 
 @pytest.fixture
