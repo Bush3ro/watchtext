@@ -102,7 +102,7 @@ watchtext Lite never downloads the video or its sound.
 - It refuses private, paid, age-restricted and DRM-protected videos and stops when a site asks for a login or suspects a bot. The AI gets a clear error.
 - Videos without captions give a clear error. Many TikToks have none.
 - Captions mishear names and numbers. Ask the AI to check what matters.
-- Tested on Windows 11 and Ubuntu 24.04. It should work on a Mac, but I have none to test on.
+- Used on Windows 11 and Ubuntu 24.04. The automatic tests also pass on macOS, but I have no Mac to try it on real videos.
 - Tested in real conversations with Claude Code. With Codex, Gemini CLI and Grok I only checked the install commands, and that Gemini and Grok connect. Reports are welcome.
 
 ## Something wrong, or missing?

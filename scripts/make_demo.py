@@ -22,7 +22,7 @@ def draw(question, steps=0, answer=0, cursor=False, ms=60):
     im = Image.new("RGB", (W, H), BG)
     d = ImageDraw.Draw(im)
     d.rounded_rectangle((PAD, 30, W - PAD, 86), 14, fill="#2a3350")
-    d.text((PAD + 20, 44), question + ("▏" if cursor else ""), font=BODY, fill=TEXT)
+    d.text((PAD + 20, 44), question + ("|" if cursor else ""), font=BODY, fill=TEXT)
     y = 108
     for i, (tool, detail, _) in enumerate(STEPS[:steps]):
         done = i < steps - 1 or answer
