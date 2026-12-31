@@ -35,7 +35,7 @@ ni la imagen de YouTube y TikTok. Todavía no está publicada y puede cambiar. *
 | YouTube y TikTok sin subtítulos | un error claro | un error claro |
 | Tus propias grabaciones y vídeos | – | reconocimiento de voz y fotogramas |
 | Pódcasts | – | reconocimiento de voz |
-| Espacio en disco | unos 100 MB | alrededor de 1 GB |
+| Espacio en disco | unos 150 MB | alrededor de 1 GB |
 | Tarjeta gráfica | no hace falta | opcional, lo acelera |
 
 ## ¿Algo no funciona?

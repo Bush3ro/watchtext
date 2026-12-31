@@ -35,7 +35,7 @@ z YouTube i TikToka. Nie jest jeszcze wydana i może się zmienić. **Chcesz ją
 | YouTube i TikTok bez napisów | jasny błąd | jasny błąd |
 | Własne nagrania i filmy z dysku | – | rozpoznawanie mowy i klatki |
 | Podcasty | – | rozpoznawanie mowy |
-| Miejsce na dysku | ok. 100 MB | ok. 1 GB |
+| Miejsce na dysku | ok. 150 MB | ok. 1 GB |
 | Karta graficzna | niepotrzebna | opcjonalna, przyspiesza |
 
 ## Coś nie działa?

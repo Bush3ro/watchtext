@@ -35,7 +35,7 @@ imagem do YouTube e do TikTok. Ainda não foi lançada e pode mudar. **Você usa
 | YouTube e TikTok sem legendas | um erro claro | um erro claro |
 | Suas próprias gravações e vídeos | – | reconhecimento de fala e quadros |
 | Podcasts | – | reconhecimento de fala |
-| Espaço em disco | cerca de 100 MB | cerca de 1 GB |
+| Espaço em disco | cerca de 150 MB | cerca de 1 GB |
 | Placa de vídeo | não precisa | opcional, acelera |
 
 ## Algo não funciona?

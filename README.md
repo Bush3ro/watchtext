@@ -49,7 +49,8 @@ Install watchtext for me by following https://raw.githubusercontent.com/Bush3ro/
 2. In Claude Desktop open **Settings → Extensions** and drag the file into that window. Or use **Advanced settings → Install Extension…** there.
 3. Press Install, then start a new chat.
 
-You do not need Python or anything else.
+You do not have to install Python or anything else. watchtext is written in Python, but Claude Desktop downloads that and the other parts by itself
+when it starts watchtext for the first time. This needs an internet connection and can take half a minute.
 
 > [!TIP]
 > Do not double-click the file. Windows often does not know what to do with it and offers other programs.
@@ -101,6 +102,7 @@ watchtext Lite never downloads the video or its sound, and it never runs the cod
 
 | What | From | Kept |
 |---|---|---|
+| Python (if there is none) and the packages it needs, once | Astral, the makers of uv, and PyPI | until you remove them |
 | Captions, title, description | the video site | as `.md` files in the watchtext folder; deleted after 30 days unless you keep them |
 | A newer yt-dlp, only after an unknown error, at most once a day, and only a release that is at least a day old | PyPI, checked against the checksum PyPI gives | in the watchtext folder. Turn it off with `WATCHTEXT_NO_UPDATE=1` |
 
@@ -125,7 +127,7 @@ pictures from YouTube and TikTok. It is not released yet and may still change.
 | YouTube and TikTok without captions | a clear error | a clear error |
 | Your own recordings and video files | – | speech recognition and still frames |
 | Podcasts | – | speech recognition |
-| Disk space | about 100 MB | about 1 GB |
+| Disk space | about 150 MB | about 1 GB |
 | Graphics card | not needed | optional, makes it faster |
 
 Most videos where somebody talks have captions, so Lite is enough for most people. **Would you use Full? [Tell me in Discussions](https://github.com/Bush3ro/watchtext/discussions)**,

@@ -9,7 +9,7 @@ The addresses contain the version, so that you install exactly what was released
 
 ## 1. The package
 
-This is watchtext **Lite**: it reads the captions of videos and needs about 100 MB. (A bigger edition, Full, is only
+This is watchtext **Lite**: it reads the captions of videos and needs about 150 MB. (A bigger edition, Full, is only
 planned and cannot be installed.)
 
 Below, `PACKAGE` stands for this address. Keep the quotes, because it contains spaces:
