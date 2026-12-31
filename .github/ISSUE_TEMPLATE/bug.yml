@@ -1,0 +1,27 @@
+name: Something does not work
+description: A video fails, the text is wrong, or watchtext does not start
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you asked your AI for and what it answered. Paste the error with its [code] if you have it.
+    validations: { required: true }
+  - type: input
+    id: link
+    attributes:
+      label: Video link
+      description: Only public videos. This is what helps the most.
+  - type: textarea
+    id: doctor
+    attributes:
+      label: Output of `watchtext doctor`
+      description: You can ask your AI to run it. Remove your user name from the paths if you like.
+      render: text
+  - type: dropdown
+    id: client
+    attributes:
+      label: Which AI app?
+      options: [Claude Desktop, Claude Code, Codex, Gemini CLI, Grok, Cursor, Other]
+    validations: { required: true }

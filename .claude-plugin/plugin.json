@@ -1,0 +1,28 @@
+{
+  "name": "watchtext",
+  "version": "0.1.0",
+  "description": "Lets AI agents read videos: the complete captions of YouTube and TikTok videos. Free, local, no API keys.",
+  "author": {
+    "name": "Bush3ro"
+  },
+  "homepage": "https://github.com/Bush3ro/watchtext",
+  "repository": "https://github.com/Bush3ro/watchtext",
+  "license": "MIT",
+  "keywords": [
+    "youtube",
+    "tiktok",
+    "transcript",
+    "video",
+    "research"
+  ],
+  "mcpServers": {
+    "watchtext": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "${CLAUDE_PLUGIN_ROOT}",
+        "watchtext"
+      ]
+    }
+  }
+}

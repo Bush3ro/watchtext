@@ -1,0 +1,15 @@
+{
+  "name": "watchtext",
+  "version": "0.1.0",
+  "description": "Lets AI agents read videos: the complete captions of YouTube and TikTok videos. Free, local, no API keys.",
+  "mcpServers": {
+    "watchtext": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "${extensionPath}",
+        "watchtext"
+      ]
+    }
+  }
+}

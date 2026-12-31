@@ -1,0 +1,42 @@
+# watchtext
+
+**Dzięki niemu Twoja AI czyta filmy.** Pełny tekst filmów z YouTube i TikToka dla agentów AI. Za darmo, na Twoim komputerze, bez kluczy API.
+
+[English](../README.md) · **Polski** · [Español](README.es.md) · [Português](README.pt-BR.md) · [简体中文](README.zh-CN.md)
+
+![AI odpowiada na pytanie o film dokumentalny NASA z linkami do konkretnych momentów](demo.gif)
+
+> [!NOTE]
+> **watchtext to narzędzie dla agentów AI, a nie aplikacja dla ludzi.** Instalujesz raz, a potem po prostu rozmawiasz ze swoją AI:
+> wklejasz link albo prosisz o zbadanie tematu. AI sama uruchamia watchtext, czyta film i odpowiada.
+
+## Lite i Full
+
+To jest wersja **Lite**. Istnieje też większa, **Full**, ale **jeszcze nad nią pracuję** i nie jest wydana.
+
+|  | **Lite** (ta) | **Full** (w przygotowaniu) |
+|---|---|---|
+| Filmy z napisami | ✅ kilka sekund | ✅ tak samo |
+| Filmy bez napisów | jasny błąd | rozpoznawanie mowy na Twoim komputerze |
+| Podgląd obrazu | – | klatki z filmu |
+| Miejsce na dysku | ok. 100 MB | ok. 1 GB |
+| Karta graficzna | niepotrzebna | opcjonalna, przyspiesza |
+
+## Instalacja
+
+**Niech zrobi to Twoja AI** (Claude Code, Codex, Gemini CLI, Grok). Wyślij jej:
+
+```text
+Install watchtext for me by following https://raw.githubusercontent.com/Bush3ro/watchtext/v0.1.0/INSTALL.md
+```
+
+**Claude Desktop:** pobierz [watchtext-lite.mcpb](https://github.com/Bush3ro/watchtext/releases/latest/download/watchtext-lite.mcpb), kliknij dwa razy i wybierz instalację.
+
+Nie działa na telefonie ani w przeglądarce, bo watchtext pracuje na Twoim komputerze.
+
+## Coś nie działa?
+
+[Napisz tutaj](https://github.com/Bush3ro/watchtext/issues/new/choose), może być po polsku. Wystarczy link do filmu i wynik `watchtext doctor`.
+Reszta informacji, w tym co narzędzie pobiera i przechowuje, jest w [angielskim README](../README.md).
+
+To darmowy projekt hobbystyczny, bez gwarancji i bez związku z YouTube, TikTokiem ani firmami od AI. Szanuj prawa autorskie i regulaminy serwisów.

@@ -1,0 +1,14 @@
+{
+  "name": "watchtext",
+  "description": "Video to text for AI agents",
+  "owner": {
+    "name": "Bush3ro"
+  },
+  "plugins": [
+    {
+      "name": "watchtext",
+      "source": "./",
+      "description": "The complete captions of YouTube and TikTok videos for your AI."
+    }
+  ]
+}
